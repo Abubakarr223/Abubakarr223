@@ -1,5 +1,7 @@
 # 👋 Welcome to My GitHub Profile!
-
+<p align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="450">
+</p>
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Abubakarr223&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
 </p>
@@ -19,7 +21,9 @@
 ---
 
 ## 🚀 About Me
-
+<p align="center">
+  <img src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" width="350">
+</p>
 Hey there! Welcome to my little corner of GitHub! 👋
 
 I'm **Abubakarr223**, a passionate developer interested in programming, problem-solving, and software development.
@@ -38,7 +42,9 @@ I believe every great software project starts with a simple idea and a little bi
 ---
 
 ## 🛠️ Languages & Technologies
-
+<p align="center">
+  <img src="https://media.giphy.com/media/KAq5w47R9rmTuvWOWa/giphy.gif" width="300">
+</p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,rust,cpp,git,github,linux" />
 </p>
@@ -46,7 +52,9 @@ I believe every great software project starts with a simple idea and a little bi
 ---
 
 ## 💻 Development Tools
-
+<p align="center">
+  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="400">
+</p>
 These are some of the tools I use in my development journey:
 
 <p align="center">
@@ -80,7 +88,9 @@ These are some of the tools I use in my development journey:
 ---
 
 ## 📊 GitHub Statistics
-
+<p align="center">
+  <img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="400">
+</p>
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Abubakarr223&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abubakarr223&layout=compact&theme=tokyonight&hide_border=true" height="165" />
