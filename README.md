@@ -102,7 +102,7 @@ I'm always happy to connect with fellow developers, exchange ideas, and discuss 
   </a>
 </p>
 
-- 📧 **Personal Email:** `YOUR_EMAIL_HERE`
+- 📧 **Personal Email:** `a41604347@gmail.com`
 - 💼 **Professional Email:** `YOUR_PROFESSIONAL_EMAIL_HERE`
 - 🌐 **Other Links:** `ADD_YOUR_LINK_HERE`
 
