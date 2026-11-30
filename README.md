@@ -47,15 +47,11 @@ I enjoy exploring different programming languages, experimenting with developmen
 
 ## 🛠️ Languages & Technologies
 
+<div>
 
-
-<div align="center">
-  <img
-    src="https://raw.githubusercontent.com/Abubakarr223/Abubakarr223/main/assets/language-display.png"
-    alt="Python, C, Rust and C++ programming languages"
-    width="650"
-  />
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,rust,cpp,git,github,linux" />
+</p>
 
 
 
