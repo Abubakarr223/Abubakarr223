@@ -49,11 +49,9 @@ I enjoy exploring different programming languages, experimenting with developmen
 
 
 <div align="center">
-
-<img src="./assets/language-display.jfif"
-     alt="Python connected to C, Rust and C++"
-     width="650" />
-
+  <img src="https://raw.githubusercontent.com/Abubakarr223/Abubakarr223/main/assets/language-display.jfif"
+       width="650"
+       alt="Python, C, Rust and C++ programming languages">
 </div>
 
 
