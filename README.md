@@ -1,15 +1,17 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:172554,100:2563eb&height=190&section=header&text=Abubakarr223&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" alt="Abubakarr223 profile banner" />
+<!-- PROFESSIONAL ANIMATED HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=200&section=header&text=Abubakarr223&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
 
-# **Abubakarr223**
+# **<mark>Abubakarr223</mark>**
 
-### Python · Rust · C++ Developer
+### 💻 Python | Rust | C++ Developer
 
-*Welcome! I build, experiment, and learn through code.*
+*Turning ideas into logic, and logic into software.*
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="380" alt="Animated coding illustration" />
+<!-- CODING GIF -->
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420" alt="Coding animation" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-Abubakarr223-181717?style=for-the-badge&logo=github)](https://github.com/Abubakarr223)
 [![Profile Views](https://komarev.com/ghpvc/?username=Abubakarr223&style=for-the-badge&color=2563eb)](https://github.com/Abubakarr223)
@@ -18,88 +20,143 @@
 
 ---
 
-## About
+## 👋 Welcome to My GitHub Profile!
 
-Hello, and thanks for stopping by!
+Hello there! Welcome to my corner of GitHub.
 
-I'm **Abubakarr223**, a developer focused on **Python, Rust, and C++**. I enjoy turning ideas into working software, strengthening my problem-solving skills, and learning how things work under the hood.
+I'm **Abubakarr223**, a developer passionate about programming, software development, logical thinking, and problem-solving.
 
-- **Languages:** Python, Rust, and C++
-- **Interests:** Software development, logic building, and problem-solving
-- **Approach:** Learn by building, experimenting, and improving
-- **Currently:** Exploring new concepts and developing practical projects
+I enjoy exploring different programming languages, experimenting with development tools, and transforming simple ideas into functional software.
+
+### 🚀 About Me
+
+- 🐍 Python Developer
+- 🦀 Rust Developer
+- ⚡ C++ Developer
+- 🧠 Interested in logic building and problem-solving.
+- ⚙️ Exploring software development and programming concepts.
+- 🤖 Interested in AI-assisted development.
+- 🌱 Always learning, experimenting, and improving.
+
+<!-- LOGIC BUILDING GIF -->
+<div align="center">
+  <img src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" width="350" alt="Logic and problem solving animation" />
+</div>
 
 ---
 
-## Languages & Technologies
+## 🛠️ Languages & Technologies
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,rust,cpp,git,github,linux&theme=dark" alt="Programming language and technology icons" />
+<img src="https://skillicons.dev/icons?i=python,rust,cpp,git,github,linux&theme=dark" alt="Programming technologies" />
 
 </div>
 
-## Development Environment
+### Programming Languages
 
-| Tool | How I use it |
+| Language | Focus |
 |---|---|
-| **Visual Studio Code** | Code editing and development |
-| **Antigravity** | AI-assisted development workflows |
-| **Cursor AI** | AI-assisted coding and exploration |
-| **Git & GitHub** | Version control and project collaboration |
+| 🐍 Python | General programming and automation |
+| 🦀 Rust | Systems programming and performance |
+| ⚡ C++ | Programming fundamentals and software development |
 
 ---
 
-## What I Enjoy Building
+## 💻 Development Tools
 
-- Small software projects and useful utilities
-- Programs that improve my logic and problem-solving
-- Experiments with Python, Rust, and C++
-- Projects that help me learn new tools and concepts
+These are the tools I use in my development environment.
 
 <div align="center">
-  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="340" alt="Animated software development illustration" />
+
+<img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="65" alt="Visual Studio Code" />
+
+</div>
+
+| Tool | Purpose |
+|---|---|
+| Visual Studio Code | Code editing and development |
+| Antigravity | AI-powered development environment |
+| Cursor AI | AI-assisted coding |
+| Git | Version control |
+| GitHub | Hosting and managing projects |
+
+---
+
+## 🧩 What I Enjoy
+
+- Building small software projects.
+- Improving logical thinking and problem-solving.
+- Experimenting with Python, Rust, and C++.
+- Exploring AI-powered programming tools.
+- Understanding how software works behind the scenes.
+- Learning new technologies through practical projects.
+
+<!-- SOFTWARE DEVELOPMENT GIF -->
+<div align="center">
+  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="420" alt="Software development animation" />
 </div>
 
 ---
 
-## GitHub Overview
+## ⚙️ My Development Philosophy
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Abubakarr223&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abubakarr223&layout=compact&hide_border=true&theme=tokyonight" alt="Most used programming languages" />
+### Think. Code. Debug. Improve.
+
+<img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="380" alt="Developer workspace animation" />
+
+> Great software starts with a simple idea, logical thinking, and consistent improvement.
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Abubakarr223&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abubakarr223&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=Abubakarr223&theme=tokyonight&hide_border=true" width="70%" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=Abubakarr223&theme=tokyonight&hide_border=true" width="75%" alt="GitHub contribution streak" />
 
 </div>
 
 ---
 
-## Connect
+## 📬 Connect With Me
 
-I'm open to connecting with other developers, sharing ideas, and learning from the wider programming community.
+I'm always happy to connect with fellow developers, exchange ideas, and discuss technology.
 
-- **Email:** `YOUR_EMAIL_HERE`
-- **Professional email:** `YOUR_PROFESSIONAL_EMAIL_HERE`
-- **Portfolio / Website:** `YOUR_WEBSITE_HERE`
-- **Other link:** `YOUR_LINK_HERE`
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL_HERE)
+
+</div>
+
+- 📧 **Personal Email:** `YOUR_EMAIL_HERE`
+- 💼 **Professional Email:** `YOUR_PROFESSIONAL_EMAIL_HERE`
+- 🌐 **Portfolio:** `YOUR_WEBSITE_HERE`
+- 🔗 **Other Links:** `YOUR_LINK_HERE`
 
 ---
 
 <div align="center">
 
-### Developer's mindset
+## ⭐ Thanks for Visiting!
 
-> Learn continuously. Build thoughtfully. Improve every day.
+*Learn continuously. Build thoughtfully. Improve every day.*
 
-Thanks for visiting my profile.
+If you find something interesting in my repositories, feel free to explore!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:172554,100:2563eb&height=100&section=footer" width="100%" alt="Footer banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=120&section=footer" width="100%" alt="Animated footer banner" />
 
-**Built with curiosity by Abubakarr223**
+**Made with ❤️ by Abubakarr223**
 
 </div>
 
