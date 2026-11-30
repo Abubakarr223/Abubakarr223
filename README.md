@@ -47,9 +47,15 @@ I enjoy exploring different programming languages, experimenting with developmen
 
 ## 🛠️ Languages & Technologies
 
+
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,rust,cpp,git,github,linux&theme=dark" alt="Programming technologies" />
+<img src="./assets/language-display.jfif"
+     alt="Python connected to C, Rust and C++"
+     width="650" />
+
+</div>
+
 
 </div>
 
