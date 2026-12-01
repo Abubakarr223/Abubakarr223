@@ -137,39 +137,101 @@ These are the tools I use in my development environment.
 
 I'm always happy to connect with fellow developers, exchange ideas, and discuss technology.
 
+<!-- ========== HEADER BANNER ========== -->
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL_HERE)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Welcome%20to%20My%20Profile&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Logic%20%E2%80%A2%20Code%20%E2%80%A2%20Creation&descAlignY=58&descSize=18" alt="Header banner" width="100%"/>
+
+<a href="https://github.com/Abubakarr223">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+there!+%F0%9F%91%8B;I+turn+logic+into+software+%F0%9F%A7%A0;Python+%7C+Rust+%7C+C%2B%2B+%F0%9F%9A%80" alt="Typing animation" />
+</a>
 
 </div>
 
-- 📧 **Personal Email:** `YOUR_EMAIL_HERE`
-- 💼 **Professional Email:** `YOUR_PROFESSIONAL_EMAIL_HERE`
-- 🌐 **Portfolio:** `YOUR_WEBSITE_HERE`
-- 🔗 **Other Links:** `YOUR_LINK_HERE`
+---
+
+## 👋 Hello, World!
+
+Hey, I'm **`Abubakarr223`** 🌟 — welcome to my corner of GitHub!
+
+I'm a **Python, Rust and C++ developer** 💻 who loves building things from the ground up: from clean, readable scripts to blazing-fast, memory-safe systems. For me, every great piece of software starts with solid logic. 🧩
+
+> 💡 *"First, solve the problem. Then, write the code."*
+
+---
+
+## 🧰 What I Do
+
+- 🐍 **Python** — automation, scripting, and rapid prototyping
+- 🦀 **Rust** — safe, fast, and reliable systems programming
+- ⚙️ **C++** — high-performance software and low-level control
+- 🧠 **Logic building** — breaking big problems into simple, elegant steps
+- 🛠️ **Software development** — designing, building, and shipping projects
+
+---
+
+## 🧑‍💻 Tech & Tools
+
+### Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,rust,cpp" alt="Languages" />
+</p>
+
+### My Dev Environment
+
+| Tool | Purpose |
+|------|---------|
+| 🟦 **VS Code** | My everyday code editor |
+| 🌌 **Antigravity** | AI-powered agentic development |
+| 🤖 **Cursor AI** | AI pair programming and faster coding |
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,linux" alt="Tools" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
+  <img src="https://img.shields.io/badge/Cursor%20AI-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor AI"/>
+  <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity"/>
+</p>
+
+---
+
+## 🧩 My Approach
+
+```text
+   💭 Think  ──►  🧠 Plan the logic  ──►  ⌨️ Code  ──►  🧪 Test  ──►  🚀 Ship
+```
+
+<div align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="320" alt="Coding animation"/>
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Abubakarr223&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abubakarr223&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</div>
+
+---
+
+## 📫 Let's Connect
+
+- 📧 **Email:** `[ ADD YOUR EMAIL HERE ]`
+- 📧 **Second Email:** `[ ADD YOUR SECOND EMAIL HERE ]`
+- 💼 **LinkedIn:** `[ ADD LINK HERE ]`
+- 🌐 **Portfolio / Website:** `[ ADD LINK HERE ]`
 
 ---
 
 <div align="center">
 
-## ⭐ Thanks for Visiting!
+### ✨ Thanks for stopping by! If you like my work, drop a ⭐ on my repos. ✨
 
-*Learn continuously. Build thoughtfully. Improve every day.*
-
-If you find something interesting in my repositories, feel free to explore!
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=120&section=footer" width="100%" alt="Animated footer banner" />
-
-**Made with ❤️ by Abubakarr223**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="Footer banner" width="100%"/>
 
 </div>
-
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" />
-</p>
-
-<p align="center">
-  **Made with ❤️ by Abubakarr223**
-</p>
